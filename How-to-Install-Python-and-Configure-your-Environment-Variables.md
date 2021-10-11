@@ -1,17 +1,35 @@
 *Unfinished: Note to self to finish/clean this up.
 
-
 # Installing Python
-1. Get the Python installer from their official page: https://www.python.org/downloads
-![]([[https://github.com/kingd0mz/install-python-wiki/blob/main/Python%20Download%20Page.png]])
+1.   Get the Python installer from their official page: [Python Download Page](https://www.python.org/downloads). For this guide, I used Python 3.9 but you may use later versions as well. 
+![](https://github.com/kingd0mz/install-python-wiki/blob/main/Python%20Download%20Page.png)
 
-Install from here: https://www.python.org/ftp/python/3.9.6/python-3.9.6-amd64.exe (You may use updated/later versions as well)
-2. Run the file. Check "Install launcher for all users..." and "Add to PATH..."
-3. Go to search bar and type python. Click open file location.
-4. Copy the address where Python.exe is located (the folder path)
-5. Win + R --> sysdm.cpl
-6. Advanced --> Environment Variables
-7. User Variables --> PATH
-8. Add New --> (Put the folder path here then move it to the top)
-9. OK --> Save.
-10. Restart VS Code to let it detect python.
+2. Run the file. Check "Install launcher for all users..." and "Add Python 3.x to PATH...". Also take note of the location where Python is installed.
+![](https://github.com/kingd0mz/install-python-wiki/blob/main/python%20setup.png)
+
+3. Open your terminal. This can be done through your IDE or opening the Command Prompt: Win + R --> cmd
+
+4. Type "python". If it proceeds to open python, Python is installed and configured correctly. Else if you encounter an error such as "Python is not recognized as an internal or external command", proceed to configuring your environment variables.
+
+5. Type "pip". If it proceeds to open pip, Pip is installed and configured correctly. Else if you encounter an error such as "Pip is not recognized as an internal or external command", proceed to configuring your environment variables.
+
+# Configuring your environment variables
+
+1. Go to search bar and type python. Click open file location.
+![](https://github.com/kingd0mz/install-python-wiki/blob/main/search.png)
+
+2. Copy the address where Python.exe is located (the folder path)
+![](https://github.com/kingd0mz/install-python-wiki/blob/main/folder.png)
+
+3. Win + R --> sysdm.cpl
+![](https://github.com/kingd0mz/install-python-wiki/blob/main/sysdmcpl.png)
+
+4. Advanced --> Environment Variables
+![](https://github.com/kingd0mz/install-python-wiki/blob/main/system-properties.png)
+
+5. User Variables --> PATH
+![](https://github.com/kingd0mz/install-python-wiki/blob/main/path.png)
+
+6. Add New --> (Put the folder path here then move it to the top)
+7. OK --> Save.
+8. Restart VS Code to let it detect python.
