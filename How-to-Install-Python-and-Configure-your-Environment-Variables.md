@@ -1,5 +1,11 @@
-Note to self to finish/clean this up.
-1. Install from here: https://www.python.org/ftp/python/3.9.6/python-3.9.6-amd64.exe (You may use updated/later versions as well)
+*Unfinished: Note to self to finish/clean this up.
+
+
+# Installing Python
+1. Get the Python installer from their official page: https://www.python.org/downloads
+![]([[https://github.com/kingd0mz/install-python-wiki/blob/main/img/path.png|alt=python]])
+
+Install from here: https://www.python.org/ftp/python/3.9.6/python-3.9.6-amd64.exe (You may use updated/later versions as well)
 2. Run the file. Check "Install launcher for all users..." and "Add to PATH..."
 3. Go to search bar and type python. Click open file location.
 4. Copy the address where Python.exe is located (the folder path)
