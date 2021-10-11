@@ -3,7 +3,7 @@
 
 # Installing Python
 1. Get the Python installer from their official page: https://www.python.org/downloads
-![]([[https://github.com/kingd0mz/install-python-wiki/blob/main/img/path.png|alt=python]])
+![]([[https://github.com/kingd0mz/install-python-wiki/blob/main/Python%20Download%20Page.png]])
 
 Install from here: https://www.python.org/ftp/python/3.9.6/python-3.9.6-amd64.exe (You may use updated/later versions as well)
 2. Run the file. Check "Install launcher for all users..." and "Add to PATH..."
