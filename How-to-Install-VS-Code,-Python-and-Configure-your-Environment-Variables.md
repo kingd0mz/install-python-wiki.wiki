@@ -1,4 +1,10 @@
-*Unfinished: Note to self to finish/clean this up.
+# Installing VS Code
+1.   Get the VS Code installer from their official page: [VS Code Download Page](https://code.visualstudio.com/). For this guide, I used Stable Build for Windows (x64) but you may use the one that fits you best. 
+![](https://github.com/kingd0mz/install-python-wiki/blob/main/vscode.png)
+
+2. Run the file. You may keep all defaults.
+
+3. Open the newly installed software to check if installation is successful.
 
 # Installing Python
 1.   Get the Python installer from their official page: [Python Download Page](https://www.python.org/downloads). For this guide, I used Python 3.9 but you may use later versions as well. 
