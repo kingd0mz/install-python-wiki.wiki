@@ -269,21 +269,3 @@ You should now have:
 * [ ] GitHub account created
 * [ ] PATH properly configured
 
-# Configuring your environment variables
-
-1. Go to search bar and type python. Click open file location.
-
-
-2. Copy the address where Python.exe is located (the folder path)
-
-3. Win + R --> sysdm.cpl
-
-
-4. Advanced --> Environment Variables
-5. User Variables --> PATH
-
-
-6. Add New --> (Put the folder path here then move it to the top)
-7. OK --> Save.
-8. Restart VS Code to let it detect python.
-
